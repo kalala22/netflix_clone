@@ -1,7 +1,11 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import NavBarVue from '@/components/NavBarVue.vue'
+</script>
 
 <template>
-  <div class="text-4xl text-center">Hello Netflix Clone</div>
+  <nav>
+    <NavBarVue />
+  </nav>
 </template>
 
 <style scoped></style>
